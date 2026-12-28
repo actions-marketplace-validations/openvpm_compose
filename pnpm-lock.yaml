@@ -201,8 +201,8 @@ importers:
         specifier: ^7.8.6
         version: 7.8.6
       tar:
-        specifier: ^8.1.12
-        version: 8.1.12
+        specifier: ^8.2.0
+        version: 8.2.0
     devDependencies:
       '@trivago/prettier-plugin-sort-imports':
         specifier: ^7.0.0
@@ -581,8 +581,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  tar@8.1.12:
-    resolution: {integrity: sha512-4XjYPYgLAbjmPxcXv/3CNUO3aNJ17yVhYGbGLlI7ZUnT9BU8Jy24Vs1+6IhLzx3DGPdTom1SNkuvvXblX4CH2w==}
+  tar@8.2.0:
+    resolution: {integrity: sha512-vxGfN5kBxjZVoLlDE+kbbPdhK1rwJNuY4mnltxJwXEaaxm4lxL6NfAmPdZtfPfSFnzfx61PRypIhthZrjI+U8g==}
     engines: {node: '>=22'}
 
   tinyglobby@0.2.17:
@@ -883,7 +883,7 @@ snapshots:
       sort-object-keys: 2.1.0
       tinyglobby: 0.2.17
 
-  tar@8.1.12: {}
+  tar@8.2.0: {}
 
   tinyglobby@0.2.17:
     dependencies:
